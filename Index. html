@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center;font-family:Arial;background:#ffe6f0;">
+<h1>Will you be my Valentine 💖💘💝</h1>
+
+<button onclick="alert('Yayyy 💕')">YES 😍</button>
+
+<button onmouseover="
+this.style.position='absolute';
+this.style.left=Math.random()*300+'px';
+this.style.top=Math.random()*300+'px';
+">NO 😜</button>
+
+</body>
+</html>
